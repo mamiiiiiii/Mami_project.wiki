@@ -2,3 +2,4 @@
 # love
 # hard
 # inovation
+![dds](https://www.reddit.com/r/AnnaNystrom/comments/6i0r9n/anna_nystrom/)
